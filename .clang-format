@@ -1,0 +1,14 @@
+BasedOnStyle: Chromium
+ColumnLimit: 120
+IncludeCategories:
+  - Regex: '"pch\.hpp"'
+    Priority: -1
+    SortPriority: -1
+  - Regex: ".*"
+    Priority: 1
+    SortPriority: 1
+AllowShortLambdasOnASingleLine: Empty
+
+# Custom formatting for function parameters
+AlignAfterOpenBracket: BlockIndent
+ContinuationIndentWidth: 2

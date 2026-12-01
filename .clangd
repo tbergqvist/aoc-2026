@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - "-Wall"
+    - "-std=c++26"
+    - "-fconstexpr-steps=100000000"
+Diagnostics:
+  MissingIncludes: Strict
+  UnusedIncludes: Strict
