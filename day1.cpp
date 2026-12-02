@@ -13,7 +13,7 @@ constexpr void constLog(const Ts&... xs) {
   }
 }
 
-constexpr int find_solution() {
+constexpr int findSolution() {
   const char fileContent[] = {
 #embed "./days/1.txt"
     };
@@ -44,6 +44,6 @@ constexpr int find_solution() {
 }
 
 int main() {
-  constexpr int s = find_solution();
+  constexpr int s = findSolution();
   std::cout << s;
 }
