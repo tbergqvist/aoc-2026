@@ -1,16 +1,7 @@
+#include "util.h"
 #include <algorithm>
-#include <iostream>
 #include <iterator>
 #include <vector>
-
-template <class... Ts>
-constexpr void constLog(const Ts&... xs) {
-  if !consteval {
-    (std::cout << ... << xs);
-  }
-}
-
-// "rvbgyo"
 
 constexpr int charToDistance(char c) {
   switch (c) {
@@ -66,7 +57,6 @@ constexpr int findSolutionA() {
       distance = nextPosition - currentPosition;
     }
     totalDistance += distance;
-    constLog("distance:", distance, "total: ", totalDistance, "\n");
     currentPosition = nextPosition;
   }
 

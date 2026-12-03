@@ -6,13 +6,6 @@
 #include <utility>
 #include <vector>
 
-template <class... Ts>
-constexpr void constLog(const Ts&... xs) {
-  if !consteval {
-    (std::cout << ... << xs);
-  }
-}
-
 constexpr int findSolution() {
   const char fileContent[] = {
 #embed "./days/1.txt"
